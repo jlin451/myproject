@@ -65,7 +65,12 @@
 
     <p>
         Every request contains a URL, a request method, and optional
-        information in the request headers.
+        information in the request headers. A request typically contains 
+        several components, including a URL, request method, headers, and 
+        sometimes a message body. Together, these components provide the server 
+        with the information necessary to identify the requested resource and 
+        determine how it should be processed. Every interaction between a browser 
+        and a website begins with an HTTP request being sent to a server.
     </p>
 
     <!-- Explanation of HTTP responses -->
@@ -81,7 +86,8 @@
     <p>
         Responses tell the browser whether a request was successful
         or if an error occurred through standard three digit HTTP 
-        status codes.
+        status codes. Responses may include images, videos, style sheets,
+        and other files required to render a website correctly. 
     </p>
 
     <!-- Common HTTP methods used in web communication -->
@@ -125,6 +131,15 @@
         </tr>
     </table>
 
+    <p>
+        Different HTTP methods allow browsers and applications to perform
+        many types of actions beyond simply viewing webpages. Modern web
+        applications depend heavily on methods such as POST, PUT, and
+        DELETE to create, update, and manage information stored on servers.
+        These methods are especially important when working with web APIs
+        and cloud-based services.
+    </p>
+
     <!-- HTTP status codes and their meanings -->
     <h2 id="status-codes">4. Status Codes</h2>
 
@@ -140,12 +155,24 @@
         <li><strong>500 Internal Server Error</strong> - Server encountered a problem.</li>
     </ul>
 
+    <p>
+        Status codes are grouped into categories based on their first
+        digit. Codes beginning with 2 indicate successful requests,
+        3 indicate redirection, 4 indicate client-side errors, and 5
+        indicate server-side errors. Understanding status codes allows
+        developers to diagnose problems and troubleshoot communication
+        between clients and servers more effectively.
+    </p>
+
     <!-- HTTP header information and uses -->
     <h2 id="headers">5. HTTP Headers</h2>
 
     <p>
-        Headers provide additional information about requests and responses.
-        They help browsers and servers understand how data should be processed.
+        Headers play an important role in website performance and security.
+        They can control caching behavior, specify accepted content types,
+        manage authentication, and communicate security policies. Modern
+        websites rely heavily on headers to ensure efficient and reliable
+        communication across the web.
     </p>
 
     <!-- Table describing common HTTP headers -->
@@ -205,21 +232,32 @@
     </p>
 
     <p>
-        Modern websites, mobile applications, and cloud services
-        often rely on APIs to exchange information. This allows 
-        developers to integrate third party services, like payment 
-        gateways, into their own platforms. 
+        APIs have become one of the most important uses of HTTP. Mobile
+        applications, social media platforms, cloud services, and
+        e-commerce websites all use APIs to exchange data between systems.
+        This allows different software applications to work together and
+        provide users with real-time information and services.
     </p>
 
     <!-- Summary of key HTTP concepts -->
     <h2 id="summary">8. Summary</h2>
 
     <p>
-        HTTP requests, responses, methods, status codes, headers,
-        HTTPS, and APIs are fundamental concepts that support modern
-        web communication. Understanding these concepts provides a
-        foundation for learning web development and networking.
-    </p>
+    HTTP requests, responses, methods, status codes, headers,
+    HTTPS, and APIs are fundamental concepts that support modern
+    web communication. Each concept contributes to the efficiency,
+    reliability, and security of interactions between clients and
+    servers across the internet.
+</p>
+
+<p>
+    Together, these technologies allow users to browse websites,
+    stream media, access cloud applications, communicate through
+    social platforms, and interact with countless online services.
+    Understanding these concepts provides a strong foundation for
+    studying web development, networking, cybersecurity, and other
+    technology-related fields.
+</p>
     
     <!-- Project footer with course website -->
     <footer>
