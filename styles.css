@@ -177,4 +177,57 @@ button:hover {
 #timer {
     color: #b32424;
 }
-`
+
+/* Tablet design */
+@media screen and (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    .toc {
+        width: 100%;
+    }
+
+    .http-image {
+        float: none;
+        display: block;
+        max-width: 100%;
+        margin: 20px auto;
+    }
+
+    .intro-box {
+        width: auto;
+    }
+}
+
+/* Mobile design */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
