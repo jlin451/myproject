@@ -1,5 +1,3 @@
-<script>
-
         // Quiz timer values
         let startTime = Date.now();
         let timeLeft = 600;
@@ -147,5 +145,3 @@
         function resetQuiz() {
             location.reload();
         }
-
-    </script>
