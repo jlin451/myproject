@@ -99,6 +99,7 @@ table {
     margin-top: 15px;
 }
 
+/* Reference Table */
 table,
 th,
 td {
@@ -112,6 +113,36 @@ td {
 
 th {
     background-color: #f8f9fa;
+}
+
+.reference-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.reference-table th,
+.reference-table td {
+    border: 1px solid #a2a9b1;
+    padding: 10px;
+    text-align: left;
+}
+
+.reference-table th {
+    background-color: #eaecf0;
+}
+
+.reference-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.reference-table a {
+    color: #0645ad;
+    text-decoration: none;
+}
+
+.reference-table a:hover {
+    text-decoration: underline;
 }
 
 /* Footer */
