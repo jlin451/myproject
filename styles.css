@@ -96,9 +96,10 @@ h2 {
 .http-basics-image {
     float: right;
     width: 450px;
+    max-width: 100%;
+    height: auto;
     margin-top: -275px;
 }
-
 
 /* Tables */
 table {
@@ -235,6 +236,14 @@ button:hover {
         margin: 20px auto;
     }
 
+    .http-basics-image {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 400px;
+        margin: 20px auto;
+    }
+
     .intro-box {
         width: auto;
     }
@@ -269,4 +278,14 @@ button:hover {
         display: block;
         overflow-x: auto;
     }
+
+    .http-basics-image {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 300px;
+        margin: 15px auto;
+    }
+
 }
+
