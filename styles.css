@@ -85,9 +85,9 @@ h2 {
 .http-image {
     float: right;
     width: 375px;
-    border: 1px solid #a2a9b1;
-    background-color: #f8f9fa;
-    padding: 5px;
+    border: none;
+    background: none;
+    padding: 0;
     margin-top: -290px;
     margin-right: 50px;
 }
